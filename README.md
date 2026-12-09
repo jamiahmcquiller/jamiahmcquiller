@@ -24,7 +24,7 @@ Network and System Security
 
 Digital defense and cyber intelligence.
 
-[github.com/jamiahmcquiller/xJ9](https://github.com/jamiahmcquiller/xJ9)
+[xjseries.github.io](https://xjseries.github.io/)
 
 ### KAERU
 
