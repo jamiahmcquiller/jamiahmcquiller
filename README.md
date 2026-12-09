@@ -32,7 +32,7 @@ Digital defense and cyber intelligence.
 
 Vulnerability assessment and exposure management. Leave nothing to luck.
 
-[github.com/jamiahmcquiller/kaeru](https://github.com/jamiahmcquiller/kaeru)
+[kaeruscan.github.io](https://kaeruscan.github.io/)
 
 ### NULL
 
