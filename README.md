@@ -26,13 +26,13 @@ Digital defense and cyber intelligence.
 
 [github.com/jamiahmcquiller/xJ9](https://github.com/jamiahmcquiller/xJ9)
 
-### KRYFT
+### KAERU
 
-<img src="assets/kryft.png" alt="Kryft" height="64">
+<img src="assets/kaeru.jpg" alt="Kaeru" height="48">
 
-Vulnerability assessment and exposure management.
+Vulnerability assessment and exposure management. Leave nothing to luck.
 
-[github.com/jamiahmcquiller/Kryft](https://github.com/jamiahmcquiller/Kryft)
+[github.com/jamiahmcquiller/kaeru](https://github.com/jamiahmcquiller/kaeru)
 
 ### NULL
 
