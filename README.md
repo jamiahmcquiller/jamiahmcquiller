@@ -20,7 +20,7 @@ Network and System Security
 
 ### xJ9
 
-<img src="assets/xj9.jpg" alt="xJ9" height="64">
+<img src="assets/xj9.jpg" alt="xJ9" height="80">
 
 Digital defense and cyber intelligence.
 
@@ -28,7 +28,7 @@ Digital defense and cyber intelligence.
 
 ### KAERU
 
-<img src="assets/kaeru.jpg" alt="Kaeru" height="48">
+<img src="assets/kaeru.jpg" alt="Kaeru" height="64">
 
 Vulnerability assessment and exposure management. Leave nothing to luck.
 
@@ -36,7 +36,7 @@ Vulnerability assessment and exposure management. Leave nothing to luck.
 
 ### NULL
 
-<img src="assets/null.jpg" alt="NULL Enterprise Technology" height="48">
+<img src="assets/null.jpg" alt="NULL Enterprise Technology" height="64">
 
 Enterprise technology management and security.
 
@@ -44,7 +44,7 @@ Enterprise technology management and security.
 
 ### CRYPTKEY
 
-<img src="assets/cryptkey.jpg" alt="CryptKey" height="64">
+<img src="assets/cryptkey.jpg" alt="CryptKey" height="80">
 
 Identity protection and authentication.
 
@@ -52,7 +52,7 @@ Identity protection and authentication.
 
 ### OFFLINE THEORY
 
-<img src="assets/offline-theory.jpg" alt="Offline Theory" height="48">
+<img src="assets/offline-theory.jpg" alt="Offline Theory" height="64">
 
 Independent cybersecurity intelligence and education.
 
