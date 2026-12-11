@@ -6,6 +6,8 @@ Building technology that protects people, systems and infrastructure.
 
 Cybersecurity professional and graduate student focused on endpoint security, vulnerability management, identity security and secure software development.
 
+Founder and editor of Offline Theory, an independent digital security journal. Builder of Kaeru, NULL, CryptKey, and xJ9.
+
 ## 01 Areas of focus
 
 Security Engineering / Vulnerability Management
